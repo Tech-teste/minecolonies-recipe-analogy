@@ -1,37 +1,37 @@
 ﻿Edifício,Módulo,Resultado da triagem de receitas vanilla,Tela de ensino,Produção e entrega
 minecolonies:baker,baker_craft,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
 minecolonies:baker,baker_smelt,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
-minecolonies:blacksmith,blacksmith_craft,minecraft:stonecutter,Pendente,Pendente
-minecolonies:builder,builder_craft,minecraft:stonecutter,Pendente,Pendente
-minecolonies:cowboy,dairyworker_craft,minecraft:cake,Pendente,Pendente
+minecolonies:blacksmith,blacksmith_craft,minecraft:stonecutter,Receita ensinada; 1 receita(s) visível(is),Pendente
+minecolonies:builder,builder_craft,minecraft:stonecutter,Receita ensinada; 1 receita(s) visível(is),Pendente
+minecolonies:cowboy,dairyworker_craft,minecraft:cake,Receita ensinada; 2 receita(s) visível(is),Pendente
 minecolonies:crusher,crusher_craft,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
-minecolonies:farmer,farmer_work,minecraft:coarse_dirt,Pendente,Pendente
+minecolonies:farmer,farmer_work,minecraft:coarse_dirt,Receita ensinada; 1 receita(s) visível(is),Pendente
 minecolonies:lumberjack,forester_craft,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
-minecolonies:miner,miner_craft,minecraft:stonecutter,Pendente,Pendente
-minecolonies:sawmill,sawmill_craft,minecraft:spruce_sign,Confirmada para gravetos e baú,Pendente
+minecolonies:miner,miner_craft,minecraft:stonecutter,Receita ensinada; 1 receita(s) visível(is),Pendente
+minecolonies:sawmill,sawmill_craft,minecraft:spruce_sign,Receita ensinada; 1 receita(s) visível(is),Pendente
 minecolonies:sawmill,sawmill_do_craft,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
 minecolonies:sifter,sifter_craft,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
 minecolonies:smeltery,smelter_smelting,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
 minecolonies:smeltery,smelter_orebreak,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
-minecolonies:stonemason,stonemason_craft,minecraft:stonecutter,Pendente,Pendente
+minecolonies:stonemason,stonemason_craft,minecraft:stonecutter,Receita ensinada; 1 receita(s) visível(is),Pendente
 minecolonies:stonemason,stonemason_do_craft,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
 minecolonies:stonesmeltery,stonesmelter_smelting,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
 minecolonies:enchanter,enchanter_craft,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
-minecolonies:glassblower,glassblower_craft,minecraft:pink_stained_glass_pane,Pendente,Pendente
+minecolonies:glassblower,glassblower_craft,minecraft:pink_stained_glass_pane,Receita ensinada; 1 receita(s) visível(is),Pendente
 minecolonies:glassblower,glassblower_do_craft,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
 minecolonies:glassblower,glassblower_smelting,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
-minecolonies:dyer,dyer_craft,minecraft:green_stained_glass,Pendente,Pendente
+minecolonies:dyer,dyer_craft,minecraft:green_stained_glass,Receita ensinada; 1 receita(s) visível(is),Pendente
 minecolonies:dyer,dyer_smelt,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
-minecolonies:fletcher,fletcher_craft,minecraft:gray_bed,Pendente,Pendente
+minecolonies:fletcher,fletcher_craft,minecraft:gray_bed,Receita ensinada; 1 receita(s) visível(is),Pendente
 minecolonies:fletcher,fletcher_do_craft,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
-minecolonies:mechanic,mechanic_craft,minecraft:waxed_oxidized_copper_trapdoor_from_honeycomb,Pendente,Pendente
+minecolonies:mechanic,mechanic_craft,minecraft:waxed_oxidized_copper_trapdoor_from_honeycomb,Receita ensinada; 1 receita(s) visível(is),Pendente
 minecolonies:mechanic,mechanic_do_craft,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
-minecolonies:plantation,plantation_craft,minecraft:writable_book,Pendente,Pendente
+minecolonies:plantation,plantation_craft,minecraft:writable_book,Receita ensinada; 1 receita(s) visível(is),Pendente
 minecolonies:concretemixer,concretemixer_craft,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
 minecolonies:netherworker,netherworker_craft,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
 minecolonies:alchemist,alchemist_craft,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
 minecolonies:alchemist,alchemist_brew,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
-minecolonies:kitchen,chef_craft,minecraft:dried_kelp,Pendente,Pendente
+minecolonies:kitchen,chef_craft,minecraft:dried_kelp,Receita ensinada; 1 receita(s) visível(is),Pendente
 minecolonies:kitchen,chef_smelt,Nenhuma receita vanilla de bancada aceita,Pendente,Pendente
 minecolonies:archery,,Sem módulo ICraftingBuildingModule,Fora do fluxo de ensino,Fora do fluxo de ensino
 minecolonies:barracks,,Sem módulo ICraftingBuildingModule,Fora do fluxo de ensino,Fora do fluxo de ensino
