@@ -8,9 +8,13 @@
 
 [Download no GitHub](https://github.com/Tech-teste/minecolonies-recipe-analogy/releases/tag/v0.8.0-beta.1) · [Página no CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-recipe-analogy-receitas-dinamicas)
 
-## Captura em PT-BR
+## English walkthrough
 
-![Tela nativa de ensino da serraria com Dinâmica: Sim](https://media.forgecdn.net/attachments/2333/537/ensinar-receita-dinamica-png.png)
+![Teaching modes in the English MineColonies interface](https://media.forgecdn.net/attachments/2333/589/teach-recipe-en-gif.gif)
+
+## Passo a passo em PT-BR
+
+![Modos de ensino na interface em português](https://media.forgecdn.net/attachments/2333/572/teach-recipe-pt-br-gif.gif)
 
 ## Instalação / Installation
 
