@@ -1,35 +1,35 @@
 # MineColonies Recipe Analogy — Receitas Dinâmicas
 
-![Ilustração da capa](recipe-analogy-logo.png)
+[English](#english) · [Português (Brasil)](#português-brasil) · [GitHub beta](https://github.com/Tech-teste/minecolonies-recipe-analogy/releases/tag/v0.8.0-beta.1) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-recipe-analogy-receitas-dinamicas)
 
-**English.** Unofficial NeoForge port of [Learn by Analogy](https://github.com/speroperz/learn-by-analogy). Teach compatible MineColonies crafters dynamic recipes that can request valid alternative ingredients from colony storage. Use the native screen to switch between dynamic and conventional teaching. The recipe list includes ingredient previews and a shortcut for eligible requests.
+## English
 
-**Português (Brasil).** Port independente para ensinar receitas dinâmicas aos fabricantes do MineColonies. Na tela de fabricação, use **Dinâmica: Sim** para permitir alternativas compatíveis com a receita ou **Dinâmica: Não** para o ensino convencional. A lista mostra os ingredientes e permite acessar pedidos fabricáveis. O atalho ensina no modo dinâmico nesta beta.
+An unofficial NeoForge port of [Learn by Analogy](https://github.com/speroperz/learn-by-analogy). Teach MineColonies crafters recipes that can use compatible ingredients from colony stock. In the sawmill preview below, the planks rotate while the result stays at **four sticks**.
 
-[Download no GitHub](https://github.com/Tech-teste/minecolonies-recipe-analogy/releases/tag/v0.8.0-beta.1) · [Página no CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-recipe-analogy-receitas-dinamicas)
+![Dynamic recipe preview showing alternating plank variants](ingredient-cycle-en.gif)
 
-## English walkthrough
+Choose **Dynamic: Yes** when teaching a recipe to allow compatible alternatives, or **Dynamic: No** for conventional teaching. To teach from an active colony order, open **Craftable requests**, select the request and check the updated recipe list.
 
-![Teaching modes in the English MineColonies interface](https://media.forgecdn.net/attachments/2333/589/teach-recipe-en-gif.gif)
+![Three in-game steps for Craftable requests](https://media.forgecdn.net/attachments/2333/631/craftable-requests-en-gif.gif)
 
-![Three steps for Craftable requests](https://media.forgecdn.net/attachments/2333/631/craftable-requests-en-gif.gif)
+**Requirements:** Minecraft Java 1.21.1, Java 21, NeoForge 21.1.x, MineColonies 1.1.1420 and BlockUI 1.0.209. Use the same addon JAR on the client and server. JEI is optional. This beta covers compatible crafting-table recipes. [Profession test matrix](matriz-profissoes-beta.1.csv).
 
-## Passo a passo em PT-BR
+---
 
-![Modos de ensino na interface em português](https://media.forgecdn.net/attachments/2333/572/teach-recipe-pt-br-gif.gif)
+## Português (Brasil)
 
-![Três etapas do atalho Pedidos fabricáveis](https://media.forgecdn.net/attachments/2333/615/craftable-requests-pt-br-gif.gif)
+Port independente do Learn by Analogy para ensinar receitas aos fabricantes do MineColonies. Na prévia da serraria, os tipos de tábua alternam e a saída continua sendo **quatro gravetos**.
 
-## Validação / Testing
+![Prévia ampliada com tábuas alternando e a saída de gravetos](ingredient-cycle-pt-br.gif)
 
-[Relatório de validação](VALIDACAO-RECEITAS.md) · [Matriz de profissões e módulos](matriz-profissoes-beta.1.csv)
+Use **Dinâmica: Sim** para permitir alternativas compatíveis ou **Dinâmica: Não** para o ensino convencional. Para aproveitar um pedido da colônia, abra **Pedidos fabricáveis**, selecione o pedido e confira a receita na lista atualizada.
 
-## Instalação / Installation
+![Três etapas de Pedidos fabricáveis em português](https://media.forgecdn.net/attachments/2333/615/craftable-requests-pt-br-gif.gif)
 
-Minecraft Java **1.21.1**, **NeoForge 21.1.x**, **Java 21**, **MineColonies 1.1.1420** e **BlockUI 1.0.209**. Instale também as dependências do MineColonies. Instale o mesmo JAR no cliente e no servidor. JEI é opcional. A produção em várias profissões e o servidor dedicado ainda estão em verificação.
+**Requisitos:** Minecraft Java 1.21.1, Java 21, NeoForge 21.1.x, MineColonies 1.1.1420 e BlockUI 1.0.209. Use o mesmo JAR no cliente e no servidor. JEI é opcional. A Beta cobre receitas compatíveis de bancada. [Relatório de validação](VALIDACAO-RECEITAS.md).
 
-## Source / Código-fonte
+## Source and credits / Código e créditos
 
-[Source archive for 0.8.0-beta.1](learnbyanalogy-source-0.8.0-beta.1.zip). Extract it, then use Java 21 and Gradle 9. Set MINECOLONIES_MODS_DIR to the folder with the compile dependencies listed in build.gradle and run gradle build.
+[Complete beta.1 source archive / Pacote de código-fonte](learnbyanalogy-source-0.8.0-beta.1.zip). Use Java 21 and Gradle 9. Set MINECOLONIES_MODS_DIR to the compile dependencies listed in build.gradle, then run gradle build.
 
-Based on Learn by Analogy by **speroperz**. Port and PT-BR interface by **Mestre e colaboradores**. [MIT license](LICENSE).
+Original Learn by Analogy by **speroperz**. NeoForge port and PT-BR interface by **Mestre e colaboradores**. [MIT license](LICENSE).
