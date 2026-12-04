@@ -12,9 +12,17 @@
 
 ![Teaching modes in the English MineColonies interface](https://media.forgecdn.net/attachments/2333/589/teach-recipe-en-gif.gif)
 
+![Three steps for Craftable requests](https://media.forgecdn.net/attachments/2333/631/craftable-requests-en-gif.gif)
+
 ## Passo a passo em PT-BR
 
 ![Modos de ensino na interface em português](https://media.forgecdn.net/attachments/2333/572/teach-recipe-pt-br-gif.gif)
+
+![Três etapas do atalho Pedidos fabricáveis](https://media.forgecdn.net/attachments/2333/615/craftable-requests-pt-br-gif.gif)
+
+## Validação / Testing
+
+[Relatório de validação](VALIDACAO-RECEITAS.md) · [Matriz de profissões e módulos](matriz-profissoes-beta.1.csv)
 
 ## Instalação / Installation
 
