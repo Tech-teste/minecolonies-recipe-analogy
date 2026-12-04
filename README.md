@@ -6,6 +6,12 @@
 
 **Português (Brasil).** Port independente para ensinar receitas dinâmicas aos fabricantes do MineColonies. Na tela de fabricação, use **Dinâmica: Sim** para permitir alternativas compatíveis com a receita ou **Dinâmica: Não** para o ensino convencional. A lista mostra os ingredientes e permite acessar pedidos fabricáveis. O atalho ensina no modo dinâmico nesta beta.
 
+[Download no GitHub](https://github.com/Tech-teste/minecolonies-recipe-analogy/releases/tag/v0.8.0-beta.1) · [Página no CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-recipe-analogy-receitas-dinamicas)
+
+## Captura em PT-BR
+
+![Tela nativa de ensino da serraria com Dinâmica: Sim](https://media.forgecdn.net/attachments/2333/537/ensinar-receita-dinamica-png.png)
+
 ## Instalação / Installation
 
 Minecraft Java **1.21.1**, **NeoForge 21.1.x**, **Java 21**, **MineColonies 1.1.1420** e **BlockUI 1.0.209**. Instale também as dependências do MineColonies. Instale o mesmo JAR no cliente e no servidor. JEI é opcional. A produção em várias profissões e o servidor dedicado ainda estão em verificação.
